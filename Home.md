@@ -22,7 +22,7 @@
   vars:
     k3s_release_version: v1.21.5+k3s1
 ```
-Additionally, update the system-upgrade-controller server and agent plans so they don't automatically upgrade the cluster
+Additionally, update the system-upgrade-controller server and agent plans so they don't automatically upgrade the cluster:
 ```
 spec:
   ...
