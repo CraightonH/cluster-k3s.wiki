@@ -22,6 +22,13 @@
   vars:
     k3s_release_version: v1.21.5+k3s1
 ```
+Additionally, update the system-upgrade-controller server and agent plans so they don't automatically upgrade the cluster
+```
+spec:
+  ...
+  version: v1.21.5+k3s1
+  ...
+```
 
 ## Flux
 1. Resources are not being provisioned into the cluster
