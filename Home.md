@@ -17,7 +17,7 @@
 
     Re-run the playbook - it has always worked the second run through
 
-2. As of writing, to use the rancher interface, the k3s version must be lower than `v1.21.5+k3s1`, so add the following block to `./provision/ansible/playbooks/k3s-install.yml
+2. As of writing, to use the rancher interface, the k3s version must not be greater than `v1.21.5+k3s1`, so add the following block to `./provision/ansible/playbooks/k3s-install.yml
 ```
   vars:
     k3s_release_version: v1.21.5+k3s1
